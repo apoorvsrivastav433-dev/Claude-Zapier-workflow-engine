@@ -41,7 +41,7 @@ From the Zapier MCP dashboard:
 
 Click Add Tool
 
-Select integrations (e.g., Gmail, Google Drive, Slack)
+Select integrations (e.g- Gmail)
 
 Verify connection under Claude MCP Server → Tools
 
